@@ -1,0 +1,107 @@
+[
+  {
+    "id": "T-1001",
+    "subject": "How do I download my invoice?",
+    "body": "Hi! Our finance team needs last month's invoice for their records. Where can I download it as a PDF? Thanks!",
+    "from": "amelia.chen@northwindlogistics.example",
+    "receivedAt": "2026-05-22T09:14:00Z"
+  },
+  {
+    "id": "T-1002",
+    "subject": "Dashboard is completely empty since this morning",
+    "body": "This is really frustrating. I open my main dashboard and every single widget says 0 or shows a blank state. Nothing has changed on my side. The whole team uses this dashboard every morning and it makes us look bad in front of leadership. Please help, this needs to be fixed today.",
+    "from": "marcus.peters@orbitfinance.example",
+    "receivedAt": "2026-05-22T08:42:00Z"
+  },
+  {
+    "id": "T-1003",
+    "subject": "doesnt work",
+    "body": "hey it doesnt work. can you fix",
+    "from": "k.brown@unknownsender.example",
+    "receivedAt": "2026-05-22T07:51:00Z"
+  },
+  {
+    "id": "T-1004",
+    "subject": "Pipedrive integration?",
+    "body": "We're moving our CRM from Salesforce to Pipedrive next quarter and want to know if Lumora supports a native Pipedrive connector. If not, what's the ETA? This would be a deciding factor for us renewing our annual contract.",
+    "from": "lucia.fernandez@brightleaf.example",
+    "receivedAt": "2026-05-22T07:30:00Z"
+  },
+  {
+    "id": "T-1005",
+    "subject": "Is Lumora HIPAA compliant?",
+    "body": "Hello, we are evaluating Lumora for a healthcare client who handles PHI. Can you confirm whether Lumora is HIPAA compliant and whether you are willing to sign a Business Associate Agreement (BAA)? We need this before we can proceed with a procurement decision.",
+    "from": "j.morales@caretrackpartners.example",
+    "receivedAt": "2026-05-22T06:58:00Z"
+  },
+  {
+    "id": "T-1006",
+    "subject": "Forgot my password",
+    "body": "Hi, I can't remember my password and the 'forgot password' link doesn't seem to be working. Can you reset it for me? My account email is the one I'm writing from.",
+    "from": "felix.tanner@orbitfinance.example",
+    "receivedAt": "2026-05-21T22:11:00Z"
+  },
+  {
+    "id": "T-1007",
+    "subject": "URGENT — exports are stuck and our Monday board meeting is in 2 hours",
+    "body": "We have a board meeting in 2 hours and the customer health export I kicked off 40 minutes ago is still 'processing'. This is unacceptable for a paid Growth plan. I need this resolved RIGHT NOW or we'll be looking at alternatives. Our CEO is going to be in the room.",
+    "from": "diana.kim@helixrecruit.example",
+    "receivedAt": "2026-05-22T07:05:00Z"
+  },
+  {
+    "id": "T-1008",
+    "subject": "Need to change the email on my account",
+    "body": "Hi team, I'm changing jobs and need to update my Lumora email from felix.tanner@orbitfinance.example to felix@tanner.example. How do I do that without losing my dashboards? Cheers.",
+    "from": "felix.tanner@orbitfinance.example",
+    "receivedAt": "2026-05-21T16:40:00Z"
+  },
+  {
+    "id": "T-1009",
+    "subject": "Re: Re: Re: Salesforce sync still failing after reconnect",
+    "body": "Following up on this thread for the third time. To recap: last Tuesday our Salesforce → Lumora sync started failing with a 401 Unauthorized error. I reconnected on Wednesday morning using the same admin user as before. Sync ran successfully for about 6 hours then failed again with the same 401. Reconnected again Thursday. Same outcome. Today is Monday, we are 6 days into this, and our Insights are completely stale. Salesforce admin confirms the user account is active and not locked, and no profile changes were made. I have screenshots of the 'Last sync' tab showing all five failure timestamps if useful. The integration is on a Growth plan workspace, workspace ID is ws_8x4qz. Please escalate to whoever can actually fix this — I've already followed every step in the troubleshooting doc.",
+    "from": "anika.shah@stratuscapital.example",
+    "receivedAt": "2026-05-22T09:02:00Z"
+  },
+  {
+    "id": "T-1010",
+    "subject": "Insight subscriptions — daily digest not arriving",
+    "body": "Hi, I subscribed to the daily Insights digest about a week ago and have not received a single email. I checked my spam folder. My subscription preferences under Settings → Profile → Notifications show 'Daily digest' is on. What's going on?",
+    "from": "rashid.osman@vendlinepartners.example",
+    "receivedAt": "2026-05-21T11:24:00Z"
+  },
+  {
+    "id": "T-1011",
+    "subject": "Setting up webhooks",
+    "body": "Hi, we'd like to set up a webhook that fires whenever a new critical Insight is detected, so we can push it into our internal incident tooling. Where in settings do I configure the webhook URL?",
+    "from": "tom.beckett@quadrantnine.example",
+    "receivedAt": "2026-05-20T15:11:00Z"
+  },
+  {
+    "id": "T-1012",
+    "subject": "SSO via Okta",
+    "body": "We want to enable SAML SSO via Okta for our workspace. Can you point me at the setup instructions and a list of the SAML attributes Lumora expects?",
+    "from": "priya.iyer@volterra.example",
+    "receivedAt": "2026-05-20T10:48:00Z"
+  },
+  {
+    "id": "T-1013",
+    "subject": "Refund for our annual plan?",
+    "body": "We signed up for the annual Growth plan 4 months ago and our usage has dropped significantly — we'd like to cancel and get a refund for the unused 8 months. Can you process that?",
+    "from": "owen.bishop@flux.example",
+    "receivedAt": "2026-05-19T13:20:00Z"
+  },
+  {
+    "id": "T-1014",
+    "subject": "EU data residency",
+    "body": "Hi, our InfoSec team is reviewing Lumora and asked whether customer data can be stored in the EU instead of the US. Is an EU region available?",
+    "from": "h.berger@kraftwerk.example",
+    "receivedAt": "2026-05-19T08:55:00Z"
+  },
+  {
+    "id": "T-1015",
+    "subject": "SOC 2 Type II report request",
+    "body": "Could you share your latest SOC 2 Type II report? Our procurement process requires it before we can finalise the contract. Happy to sign an NDA if needed.",
+    "from": "n.alvarez@meridian.example",
+    "receivedAt": "2026-05-18T17:02:00Z"
+  }
+]

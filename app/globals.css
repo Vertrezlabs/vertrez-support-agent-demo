@@ -1,0 +1,64 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html,
+body {
+  background-color: #0a0a0a;
+  color: #fafafa;
+  font-family: var(--font-inter), system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+  background: rgba(59, 130, 246, 0.35);
+  color: #fafafa;
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 6px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.16);
+}
+
+.btn {
+  @apply inline-flex items-center justify-center gap-2 rounded-[10px] border border-[rgba(255,255,255,0.08)] bg-elevated px-3 py-1.5 text-sm font-medium text-primary transition-colors hover:bg-[#222] disabled:cursor-not-allowed disabled:opacity-50;
+}
+.btn-primary {
+  @apply inline-flex items-center justify-center gap-2 rounded-[10px] border border-accent/40 bg-accent/15 px-3 py-1.5 text-sm font-medium text-primary transition-colors hover:bg-accent/25 disabled:cursor-not-allowed disabled:opacity-50;
+}
+.btn-success {
+  @apply inline-flex items-center justify-center gap-2 rounded-[10px] border border-success/40 bg-success/10 px-3 py-1.5 text-sm font-medium text-success transition-colors hover:bg-success/20 disabled:cursor-not-allowed disabled:opacity-50;
+}
+.btn-danger {
+  @apply inline-flex items-center justify-center gap-2 rounded-[10px] border border-danger/40 bg-danger/10 px-3 py-1.5 text-sm font-medium text-danger transition-colors hover:bg-danger/20 disabled:cursor-not-allowed disabled:opacity-50;
+}
+.btn-ghost {
+  @apply inline-flex items-center justify-center gap-2 rounded-[10px] px-2.5 py-1.5 text-sm text-secondary transition-colors hover:bg-elevated hover:text-primary;
+}
+.card {
+  @apply rounded-[12px] border border-[rgba(255,255,255,0.08)] bg-surface;
+}
+.chip {
+  @apply inline-flex items-center gap-1.5 rounded-[8px] border border-[rgba(255,255,255,0.08)] bg-elevated px-2 py-1 text-[11px] font-medium text-secondary;
+}
+.dot {
+  @apply h-1.5 w-1.5 rounded-full bg-muted;
+}
+
+/* Category / priority / sentiment colour tokens — applied via `chip-<color>` */
+.chip-blue   { @apply border-blue-500/30 bg-blue-500/10 text-blue-300; }
+.chip-amber  { @apply border-amber-500/30 bg-amber-500/10 text-amber-300; }
+.chip-red    { @apply border-red-500/30 bg-red-500/10 text-red-300; }
+.chip-green  { @apply border-green-500/30 bg-green-500/10 text-green-300; }
+.chip-purple { @apply border-purple-500/30 bg-purple-500/10 text-purple-300; }
+.chip-zinc   { @apply border-zinc-500/30 bg-zinc-500/10 text-zinc-300; }
